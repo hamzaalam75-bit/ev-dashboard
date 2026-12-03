@@ -1,14 +1,14 @@
 fact_id,fact,fetched_at
-owid_latest_year,Latest year in global EV sales data: 2025,2026-12-02 10:06:17
-world_total,"World EV sales in 2025: 21,200,000",2026-12-02 10:06:17
-owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-02 10:06:17
-china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-02 10:06:17
-us_stations,"US EV charging stations total: 92,127. Top states: CA 22,282, NY 6,233, MA 4,974",2026-12-02 10:06:17
-evdb_summary,"EV Database (Europe), 1125 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-02 10:06:17
-evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-02 10:06:17
-pk_listings,"PakWheels used EV listings: 75 total, 66 with clean price. Median price PKR 88.0 lakh",2026-12-02 10:06:17
-pk_brand_price,"Median PKR lakh by brand: Alektra 14, Honri 34, Smart 44, Chery 58, Nissan 62, MG 66, BYD 76, ORA 76, Forthing 88, Jaecoo 95, Deepal 107, Audi 135, Tesla 135, BMW 230, Porsche 335, Mercedes-Benz 350, Jaguar 350",2026-12-02 10:06:17
-pk_suspect,PakWheels listings flagged suspect (missing/odd price): 9,2026-12-02 10:06:17
-stock_change,"EV stock change over data window (2026-09-02 to 2026-12-01): BYDDY -30.2%, LCID -39.9%, NIO -30.6%, RIVN -20.2%, TSLA +18.9%",2026-12-02 10:06:17
-wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 351, max 478",2026-12-02 10:06:17
-news,"Recent headlines: Tesla delivers 4 Semis to RoadEx, an 80-truck LA port drayage fleet | The Kia EV3 or Chevy Equinox EV — which offers more range for less? | Kia is overhauling the EV5 with a new style and high-tech interior [Video] | EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026 | Fully electric cars just outsold gas cars over a year in an EU first | Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",2026-12-02 10:06:17
+owid_latest_year,Latest year in global EV sales data: 2025,2026-12-03 14:28:28
+world_total,"World EV sales in 2025: 21,200,000",2026-12-03 14:28:28
+owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-03 14:28:28
+china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-03 14:28:28
+us_stations,"US EV charging stations total: 92,250. Top states: CA 22,327, NY 6,233, MA 4,978",2026-12-03 14:28:28
+evdb_summary,"EV Database (Europe), 1125 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-03 14:28:28
+evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-03 14:28:28
+pk_listings,"PakWheels used EV listings: 75 total, 68 with clean price. Median price PKR 100.0 lakh",2026-12-03 14:28:28
+pk_brand_price,"Median PKR lakh by brand: Alektra 11, Honri 34, Nissan 52, Chery 58, MG 59, BYD 86, Forthing 98, Jaecoo 100, Tesla 115, Deepal 124, Audi 140, Mercedes-Benz 255, BMW 260, Porsche 330, Jaguar 350",2026-12-03 14:28:28
+pk_suspect,PakWheels listings flagged suspect (missing/odd price): 7,2026-12-03 14:28:28
+stock_change,"EV stock change over data window (2026-09-03 to 2026-12-02): BYDDY -35.9%, LCID -39.3%, NIO -34.7%, RIVN -22.8%, TSLA +12.8%",2026-12-03 14:28:28
+wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 353, max 478",2026-12-03 14:28:28
+news,"Recent headlines: Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping | Anker Cyber Week E10 whole-home backup system sale from exclusive $3,799, Hiboy DK1 electr | The $30,000 Chevy Bolt EV is about to disappear as GM ends production next month, sources  | Congress passes energy permitting reform and it’s (probably?) a good thing | Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea | This utility will pay GM EV drivers to let it schedule their charging",2026-12-03 14:28:28
