@@ -1,14 +1,14 @@
 fact_id,fact,fetched_at
-owid_latest_year,Latest year in global EV sales data: 2025,2026-12-05 19:52:33
-world_total,"World EV sales in 2025: 21,200,000",2026-12-05 19:52:33
-owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-05 19:52:33
-china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-05 19:52:33
-us_stations,"US EV charging stations total: 92,320. Top states: CA 22,331, NY 6,235, MA 4,980",2026-12-05 19:52:33
-evdb_summary,"EV Database (Europe), 1130 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-05 19:52:33
-evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-05 19:52:33
-pk_listings,"PakWheels used EV listings: 75 total, 72 with clean price. Median price PKR 81.0 lakh",2026-12-05 19:52:33
-pk_brand_price,"Median PKR lakh by brand: Alektra 12, Rinco 28, Smart 44, JMEV 50, Nissan 52, Dongfeng 56, Seres 60, Chery 60, Hyundai 75, MG 76, Omoda 80, BYD 81, Forthing 95, Jaecoo 99, Deepal 130, Audi 145, BMW 227, Porsche 338",2026-12-05 19:52:33
-pk_suspect,PakWheels listings flagged suspect (missing/odd price): 3,2026-12-05 19:52:33
-stock_change,"EV stock change over data window (2026-09-08 to 2026-12-04): BYDDY -34.9%, LCID -40.6%, NIO -36.7%, RIVN -23.9%, TSLA +11.5%",2026-12-05 19:52:33
-wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 354, max 478",2026-12-05 19:52:33
-news,"Recent headlines: Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14 | NYC just voted to ban its fastest street-legal e-bikes | Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet | Enphase’s Texas home battery pilot offers $2,100 in bill credits | Why NYC is trying to ban street-legal e-bikes | More battery-powered locomotives headed to Union Pacific yards in 2027",2026-12-05 19:52:33
+owid_latest_year,Latest year in global EV sales data: 2025,2026-12-06 05:47:00
+world_total,"World EV sales in 2025: 21,200,000",2026-12-06 05:47:00
+owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-06 05:47:00
+china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-06 05:47:00
+us_stations,"US EV charging stations total: 92,310. Top states: CA 22,333, NY 6,234, MA 4,981",2026-12-06 05:47:00
+evdb_summary,"EV Database (Europe), 1130 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-06 05:47:00
+evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-06 05:47:00
+pk_listings,"PakWheels used EV listings: 75 total, 72 with clean price. Median price PKR 76.8 lakh",2026-12-06 05:47:00
+pk_brand_price,"Median PKR lakh by brand: Alektra 12, Rinco 28, Smart 44, JMEV 50, Nissan 52, Dongfeng 56, Seres 60, Chery 60, Hyundai 75, MG 76, BYD 77, Omoda 80, Forthing 89, Jaecoo 99, Deepal 131, Audi 145, BMW 227, Porsche 338",2026-12-06 05:47:00
+pk_suspect,PakWheels listings flagged suspect (missing/odd price): 3,2026-12-06 05:47:00
+stock_change,"EV stock change over data window (2026-09-08 to 2026-12-04): BYDDY -34.9%, LCID -40.6%, NIO -36.7%, RIVN -23.9%, TSLA +11.5%",2026-12-06 05:47:00
+wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 351, max 478",2026-12-06 05:47:00
+news,"Recent headlines: Tesla’s ‘partial’ China approval: $9,600 for hands-on, older FSD v14 | NYC just voted to ban its fastest street-legal e-bikes | Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet | Enphase’s Texas home battery pilot offers $2,100 in bill credits | Xpeng puts a bullish price on its consumer humanoid robots | Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",2026-12-06 05:47:00
