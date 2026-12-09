@@ -1,14 +1,14 @@
 fact_id,fact,fetched_at
-owid_latest_year,Latest year in global EV sales data: 2025,2026-12-08 23:06:21
-world_total,"World EV sales in 2025: 21,200,000",2026-12-08 23:06:21
-owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-08 23:06:21
-china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-08 23:06:21
-us_stations,"US EV charging stations total: 92,253. Top states: CA 22,310, NY 6,223, MA 4,981",2026-12-08 23:06:21
-evdb_summary,"EV Database (Europe), 1130 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-08 23:06:21
-evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-08 23:06:21
-pk_listings,"PakWheels used EV listings: 75 total, 71 with clean price. Median price PKR 89.9 lakh",2026-12-08 23:06:21
-pk_brand_price,"Median PKR lakh by brand: Alektra 14, Nissan 53, Chery 60, MG 66, Seres 72, BYD 85, Omoda 87, Forthing 95, Jaecoo 96, Audi 134, Deepal 137, Mercedes-Benz 200, BMW 245, Porsche 350",2026-12-08 23:06:21
-pk_suspect,PakWheels listings flagged suspect (missing/odd price): 4,2026-12-08 23:06:21
-stock_change,"EV stock change over data window (2026-09-09 to 2026-12-08): BYDDY -32.9%, LCID -45.7%, NIO -37.3%, RIVN -26.0%, TSLA -0.8%",2026-12-08 23:06:21
-wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 350, max 478",2026-12-08 23:06:21
-news,"Recent headlines: Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y | Nice: Santa set to deliver gifts in a custom electric semi truck | EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectr | The Lexus TZ is on sale for under $65,000, but the long-range version costs more | Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y | IONNA brings discounted charging and Plug & Charge to Stellantis EVs",2026-12-08 23:06:21
+owid_latest_year,Latest year in global EV sales data: 2025,2026-12-09 09:36:12
+world_total,"World EV sales in 2025: 21,200,000",2026-12-09 09:36:12
+owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-09 09:36:12
+china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-09 09:36:12
+us_stations,"US EV charging stations total: 92,346. Top states: CA 22,317, NY 6,224, MA 4,984",2026-12-09 09:36:12
+evdb_summary,"EV Database (Europe), 1130 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-09 09:36:12
+evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-09 09:36:12
+pk_listings,"PakWheels used EV listings: 75 total, 71 with clean price. Median price PKR 90.0 lakh",2026-12-09 09:36:12
+pk_brand_price,"Median PKR lakh by brand: Alektra 14, Nissan 53, Chery 60, MG 66, Seres 72, BYD 85, Forthing 95, Jaecoo 96, Deepal 130, Audi 134, Mercedes-Benz 160, BMW 228, Porsche 350",2026-12-09 09:36:12
+pk_suspect,PakWheels listings flagged suspect (missing/odd price): 4,2026-12-09 09:36:12
+stock_change,"EV stock change over data window (2026-09-09 to 2026-12-08): BYDDY -33.0%, LCID -45.7%, NIO -37.3%, RIVN -26.0%, TSLA -0.8%",2026-12-09 09:36:12
+wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 350, max 478",2026-12-09 09:36:12
+news,"Recent headlines: Tesla’s 4680 battery chief exits as cells hold back vehicle production | Nice: Santa set to deliver gifts in a custom electric semi truck | Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y | EcoFlow Christmas Sale offers 50% power station discounts + bonus savings from $229, Lectr | Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y | from Recent Videos Electrek Logo",2026-12-09 09:36:12
