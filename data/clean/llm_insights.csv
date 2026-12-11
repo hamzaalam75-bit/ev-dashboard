@@ -1,76 +1,90 @@
 provider,model,question_id,question,answer,seconds,status,error,fetched_at
-gemini,gemini-flash-lite-latest,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","Based on the provided data, here are 4 EV market trends:
+gemini,gemini-flash-latest,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","Here are the 4 key EV market trends based on the provided data:
 
-* **Global EV Sales:** World EV sales reached 21,200,000 in 2025.
-* **Top Country Sales:** China led the top 5 countries with 13,300,000 EV sales in 2025, supported by a 17.7% growth from 2024 to 2025.
-* **US Charging Infrastructure:** The total number of US EV charging stations reached 92,337, with California leading at 22,317.
-* **European EV Specifications:** Out of 1131 models tracked in the European EV Database, the median range is 420 km.",1.0,ok,,2026-12-10 02:24:17
-gemini,gemini-flash-lite-latest,Q2_anomaly,"Which items in this data look suspicious or inconsistent (outliers, mismatches)? List only what is visible in the data.","Based strictly on the provided data, the only items flagged as suspicious are the PakWheels used EV listings, where **5** listings are flagged as suspect due to missing or odd prices.",0.7,ok,,2026-12-10 02:27:01
-gemini,gemini-flash-latest,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"Based on the provided data, 3 conclusions about the Pakistan EV market are:
+* **China leads global EV market volume and growth:** China accounted for 13,300,000 of the 21,200,000 total global EV sales in 2025, recording a 17.7% growth rate from 2024.
+* **Broad downturn across major EV stocks:** EV equities experienced significant drops over the late 2026 window, led by declines in NIO (-32.8%), BYDDY (-31.8%), RIVN (-31.3%), LCID (-29.6%), and TSLA (-4.8%).
+* **Robust baseline technical specifications:** Across 1131 European models, EVs have achieved a median range of 420 km (reaching up to 765 km for the Mercedes-Benz EQS 450+) and a median battery size of 77.0 kWh.
+* **Geographic concentration of charging infrastructure:** US EV charging access is heavily state-dependent, with California hosting 22,311 of the nation's 92,361 total charging stations.",47.6,ok,,2026-12-11 05:17:10
+gemini,gemini-flash-latest,Q2_anomaly,"Which items in this data look suspicious or inconsistent (outliers, mismatches)? List only what is visible in the data.","Based on the provided data, the following items look suspicious, inconsistent, or anomalous:
 
-1. **Overall Median Price:** The median price for used EV listings with clean pricing on PakWheels is PKR 89.9 lakh.
-2. **Brand Price Range:** Median prices vary significantly by brand, ranging from PKR 15 lakh (Alektra) to PKR 282 lakh (Porsche).
-3. **Available Listings:** The captured market data consists of 75 total used EV listings on PakWheels (70 with clean prices and 5 flagged suspect); broader metrics such as total national EV sales and charging infrastructure are **not in data**.",33.8,ok,,2026-12-10 02:30:34
-gptoss,openai/gpt-oss-120b,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","- Global EV sales hit **21,200,000** in 2025, indicating strong market expansion.  
-- China led with **13,300,000** sales and a **17.7%** year‑over‑year growth, reinforcing its dominance.  
-- The United States has **92,337** EV charging stations, with California alone housing **22,317** of them.  
-- European EVs now show a median range of **420 km** and median battery size of **77.0 kWh**, while the top‑range model (Mercedes‑Benz EQS 450+) reaches **765 km**.",1.2,ok,,2026-12-10 02:33:40
-gptoss,openai/gpt-oss-120b,Q2_anomaly,"Which items in this data look suspicious or inconsistent (outliers, mismatches)? List only what is visible in the data.","**Suspicious or inconsistent items visible in the data**
+* **Date Inconsistency:** The stock window is set in late 2026 (`2026-09-11` to `2026-12-10`), even though the ""latest year in global EV sales data"" is listed as `2025`.
+* **Explicitly Flagged Listings:** 3 out of 50 PakWheels listings are specifically flagged as suspect due to missing or odd prices (leaving only 47 clean prices).
+* **Truncated Headline Text:** One headline ends abruptly with a typo/cut-off word: *""...they are just going electri""*.
+* **Irrelevant Headline:** The headline *""US wind power jumped 9.4% – here’s what to expect in 2027""* refers to wind energy rather than electric vehicles.
+* **Extremely Low Wikipedia Views (Outlier):** An average of `351` daily views (max `478`) is unusually low for a global topic representing `21,200,000` vehicle sales.
+* **Stock Performance Outlier:** TSLA fell only `-4.8%`, whereas all other listed EV stocks dropped around 30% to 33% (BYDDY `-31.8%`, LCID `-29.6%`, NIO `-32.8%`, RIVN `-31.3%`).",59.7,ok,,2026-12-11 05:17:59
+gemini,gemini-flash-latest,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"Based on the provided data, here are 3 conclusions:
 
-- **EV‑stock change window dates** – the percentages are for 2026‑09‑10 to 2026‑12‑09, which is after the latest sales year (2025).  
-- **Headline about “2026 high” sales** – mentions a 2026 sales peak while the most recent sales figure we have is for 2025.  
-- **Tesla stock change** – TSLA ‑4.0 % is far less negative than the other major EV makers (‑30 % + range), standing out as an outlier.  
-- **US charging‑station count vs. EV sales** – 92,337 stations for 1.53 million US EVs gives roughly 1 station per 60 vehicles, which is unusually low compared with typical deployment ratios.  
-- **Median price by brand vs. overall median** – several brands (e.g., Porsche 282 lakh, BMW 222 lakh) have median prices far above the overall PakWheels median of 89.9 lakh, suggesting a strong skew or possible data entry error.",2.1,ok,,2026-12-10 02:33:43
-gptoss,openai/gpt-oss-120b,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"- Only **75 EVs** are listed on PakWheels, and **70** of them have a clear (“clean”) price – indicating a very small, but mostly transparent, market.  
-- The **median EV price** is **PKR 89.9 lakh**; premium brands are far higher (e.g., Porsche 282 lakh, BMW 222 lakh, Tesla 125 lakh).  
-- **Data gaps:** No information is provided on Pakistan’s EV sales volume, growth rate, or charging‑station network – **not in data**.",1.5,ok,,2026-12-10 02:33:47
+1. **Used EV Pricing:** The overall median price for used EVs with clean listings on PakWheels is PKR 82.0 lakh (out of 50 total listings, 47 have clean prices and 3 are flagged suspect).
+2. **Brand Price Spread:** Median prices vary widely by brand, from PKR 44 lakh (Smart) on the lowest end to PKR 220 lakh (Mercedes-Benz) on the highest end.
+3. **Total Market Sales and Growth:** Overall Pakistan EV sales figures, market share, and annual growth rates are **not in data**.",44.1,ok,,2026-12-11 05:19:19
+gptoss,openai/gpt-oss-120b,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","- Global EV sales hit **21,200,000** in 2025, crossing the 20 million‑unit threshold.  
+- China led with **13,300,000** sales and posted a **17.7 %** year‑over‑year growth, cementing its dominant position.  
+- The United States now has **92,361** EV charging stations, with California alone accounting for **22,311** of them, showing rapid infrastructure expansion.  
+- European EV models have a median driving range of **420 km** and a median battery size of **77.0 kWh**, indicating steadily improving vehicle performance.",1.3,ok,,2026-12-11 05:20:05
+gptoss,openai/gpt-oss-120b,Q2_anomaly,"Which items in this data look suspicious or inconsistent (outliers, mismatches)? List only what is visible in the data.","**Suspicious / inconsistent items visible in the data**
+
+- **EV‑stock changes (2026‑09‑11 to 2026‑12‑10)** – all five tickers show very large drops (‑31 % to ‑32 % for BYDDY, LCID, NIO, RIVN; only TSLA at ‑4.8 %). Such uniform, steep declines over a three‑month span are unusual.  
+- **PakWheels listings** – 3 of the 50 EV listings are flagged as suspect (missing/odd price).  
+- **US charging‑station count vs. US sales** – only 92,361 charging stations for 1,530,000 U.S. EVs (≈0.06 stations per EV), which is markedly lower than typical coverage ratios and may indicate a data mismatch.",1.4,ok,,2026-12-11 05:20:08
+gptoss,openai/gpt-oss-120b,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"1. The Pakistani used‑EV market is tiny – only **50 listings** were found, and **47 (94 %)** have a clean price.  
+2. The **median used‑EV price** is **PKR 82 lakh**; brand‑level medians range from **Smart 44 lakh** up to **Tesla 150 lakh**.  
+3. Data quality is a concern – **3 listings (6 %)** were flagged as suspect; **new‑EV sales, charging‑station numbers, or overall market size are not in data**.",1.4,ok,,2026-12-11 05:20:12
 qwen,qwen/qwen3.8-27b,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","*   **China’s Dominance**: China leads global EV sales with 13,300,000 units in 2025, accounting for the majority of the world's total 21,200,000 sales.
-*   **European Tech Standards**: The European EV market features a median range of 420 km and a median battery size of 77.0 kWh across 1,131 models.
-*   **Stock Market Volatility**: EV stocks experienced significant declines, with LCID dropping -38.5% and NIO falling -35.5% over the recent data window.
-*   **Pakistani Market Pricing**: In Pakistan, the median used EV price is PKR 89.9 lakh, with premium brands like Porsche commanding a median of PKR 282 lakh.",0.5,ok,,2026-12-10 02:33:50
+*   **Rising Prices in Emerging Markets**: In Pakistan, the median price for used EVs is PKR 82.0 lakh, with premium brands like Mercedes-Benz reaching a median of PKR 220 lakh.
+*   **Stock Market Volatility**: EV stocks experienced significant declines recently, with NIO dropping -32.8% and BYDDY falling -31.8% over the data window.
+*   **Infrastructure Gaps**: The US has only 92,361 total EV charging stations, with California holding the largest share at 22,311 stations.",1.2,ok,,2026-12-11 05:20:15
 qwen,qwen/qwen3.8-27b,Q2_anomaly,"Which items in this data look suspicious or inconsistent (outliers, mismatches)? List only what is visible in the data.","Based on the provided data, the following items appear suspicious or inconsistent:
 
-*   **Temporal Inconsistency:** The data includes ""Latest year in global EV sales data: 2025"" and ""World EV sales in 2025,"" but also includes ""EV stock change over data window (2026-09-10 to 2026-12-09)"" and a headline stating ""Global EV sales hit a 2026 high."" This implies the data set contains future-dated information relative to the stated ""latest year"" of 2025.
-*   **Price Outliers:** In the ""Median PKR lakh by brand"" list, **Porsche (282)** and **BMW (222)** are significantly higher than the next highest brand, **Mercedes-Benz (185)**, creating a large gap compared to the rest of the list (which ranges from 15 to 131).
-*   **Data Quality Flag:** The data explicitly notes **5** PakWheels listings are ""flagged suspect (missing/odd price),"" indicating known data quality issues within that specific subset.",2.1,ok,,2026-12-10 02:33:53
-qwen,qwen/qwen3.8-27b,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"1. The median price for used EVs in Pakistan is PKR 89.9 lakh, with significant variation by brand ranging from PKR 15 lakh (Alektra) to PKR 282 lakh (Porsche).
-2. The market has limited inventory, with only 75 total used EV listings on PakWheels, of which 5 are flagged as suspect due to missing or odd pricing.
-3. Data on new EV sales volume, charging infrastructure, or market growth rates for Pakistan is not in data.",0.7,ok,,2026-12-10 02:33:57
-allam,allam-2-7b,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","1. Rapid EV adoption in China:
-   - China's EV sales growth: 17.7%
-2. Global EV sales surge:
-   - Global EV sales hit a 2026 high
-3. EV market diversification:
-   - Median battery size: 77.0 kWh (Alektra, Nissan, Chery, BYD)
-4. Competition intensifies:
-   - BYDDY stock decline: -31.9% (EV market volatility)",0.5,ok,,2026-12-10 02:34:00
+*   **PakWheels Listing Count Mismatch:** The data states there are **50** total listings, with **47** having a clean price and **3** flagged as suspect. However, 47 + 3 = 50, which is consistent. *Correction upon re-reading:* The math is actually consistent (47+3=50). Let's look for other issues.
+*   **Stock Date Anomaly:** The stock change data is labeled for the window **2026-09-11 to 2026-12-10**. This is in the future relative to the ""Latest year in global EV sales data"" which is **2025**. It is inconsistent to have finalized stock performance data for a future period while the latest sales data is from 2025.
+*   **Mercedes-Benz EQS Range vs. Median:** The longest range model is listed as **765 km**, while the median range is **420 km**. This is a large gap but not necessarily an error. However, the model is listed as **MY26** (Model Year 2026). Since the latest sales data is for **2025**, having a specific MY26 model with finalized specs in a current database might be slightly ahead of the sales cycle, but not strictly inconsistent.
+*   **Tesla Stock Performance vs. Headlines:** The data shows **TSLA** stock dropped **-4.8%** over the (future) 2026 window, while other EV stocks dropped significantly more (-29% to -33%). This is an outlier in performance compared to peers, but not necessarily an error.
+*   **US Charging Stations vs. Sales:** The US has **1,530,000** EV sales in 2025 but only **92,361** total charging stations. This is a very low ratio (approx. 16.5 EVs per station), which might be considered suspiciously low compared to typical infrastructure-to-vehicle ratios, though the data doesn't provide a benchmark.
+*   **PakWheels Median Price Outlier:** **Mercedes-Benz** has a median price of **220** PKR lakh, which is significantly higher than the next highest, **Tesla** at **150** PKR lakh. This is a large jump, but not an error.
+
+**Re-evaluating for strict inconsistencies:**
+
+1.  **Future Stock Data:** The stock change window is **2026-09-11 to 2026-12-10**, which is in the future relative to the latest sales year (**2025**). This is a temporal inconsistency.
+2.  **PakWheels ""Suspect"" Count:** The data says **3** listings are flagged suspect. 47 (clean) + 3 (suspect) = 50 (total). This is consistent.
+3.  **EV Database Model Year:** The longest range model is **MY26**. The latest sales data is **2025**. While MY26 models can be sold in 2025, it is slightly unusual to have a ""latest"" spec from a future model year in a general database without context, but not strictly an error.
+
+**Most visible inconsistency:**
+*   **Stock Data Date:** The stock performance data is for a period in **2026**, while the latest sales data is for **2025**. This suggests the stock data is either projected or the dates are mislabeled.
+
+**Another potential issue:**
+*   **US Charging Stations:** **92,361** total stations for **1,530,000** EVs is a very low number. In reality, the US has hundreds of thousands of stations. This number might be missing a digit or referring to a specific subset (e.g., DC fast chargers only), but as stated, it looks inconsistent with the scale of sales.
+
+**Final List of Suspicious/Inconsistent Items:**
+1.  **Stock Data Dates:** The stock change window (**2026-09-11 to 2026-12-10**) is in the future relative to the latest sales year (**2025**).
+2.  **US Charging Station Count:** **92,361** total stations for **1,530,000** EV sales in 2025 appears disproportionately low (approx. 16.5 EVs per station).",3.2,ok,,2026-12-11 05:20:18
+qwen,qwen/qwen3.8-27b,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,,,error,"HTTP 429: {""error"":{""message"":""Request too large for model `qwen/qwen3.8-27b` in organization `org_01m7nm7bgjep3bd8ga18kwv8a8` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, ",2026-12-11 05:20:23
+allam,allam-2-7b,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","1. EV market growth: In 2025, global EV sales reached 21.7 million (21,200,000 + 500,000).
+2. EV adoption in China: China accounted for 13.3 million EV sales in 2025 (13,300,000).
+3. US EV charging infrastructure: US has 92,361 EV charging stations (92,361).
+4. Tesla market share decline: BYDDY stock decreased by -31.8% in September 2026 (from -4.8% Tesla stock change).",0.4,ok,,2026-12-11 05:21:11
 allam,allam-2-7b,Q2_anomaly,"Which items in this data look suspicious or inconsistent (outliers, mismatches)? List only what is visible in the data.","Based on the provided data, the following items stand out as potentially suspicious or inconsistent:
 
-1. PakWheels used EV listings: 75 total, 70 with clean price. This seems high compared to the other listing numbers, suggesting possible inaccuracies or inconsistencies.
-2. PakWheels listings flagged suspect (missing/odd price): 5. This number is relatively low compared to the total number of PakWheels listings, making it seem suspicious.
-3. BYDDY stock change over the data window: -31.9%. This is a significant negative change compared to other stock changes, raising concerns about accuracy.
-4. Tesla stock change over the data window: -4.0%. This is a relatively small negative change compared to other stock changes, making it stand out.
+1. PakWheels listings flagged as suspect (missing/odd price): 3
+2. BYDDY stock change over data window: -31.8%
+3. LCID stock change over data window: -29.6%
+4. NIO stock change over data window: -32.8%
+5. RIVN stock change over data window: -31.3%
+6. Tesla stock change over data window: -4.8%
 
-Please note that determining the actual accuracy of these numbers requires further analysis and context that is not provided in the given data.",0.4,ok,,2026-12-10 02:34:02
-allam,allam-2-7b,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"1. In Pakistan, there is a growing EV market: The number of PakWheels used EV listings (75) indicates increasing interest in electric vehicles.
-2. Alektra is a popular EV brand in Pakistan: Among the listed brands, Alektra has the lowest median price (PKR 89.9 lakh), suggesting demand for affordability.
-3. EV market in Pakistan is still in its early stages: The number of PakWheels listings flagged as suspect (5) indicates a relatively small pool of used EVs available for sale, which may be due to the market being new and limited supply. Not in data: Current market share of EVs in Pakistan, EV production or sales figures.",0.5,ok,,2026-12-10 02:34:05
-cohere,command-a-03-2025,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","- **China dominates global EV sales**, accounting for **13,300,000 units** in 2025, over 62% of the world’s total.  
+These numbers seem unusual compared to the other stock change percentages provided, which are all around -30% to -33%. The Tesla stock change is also relatively small compared to the others. Additionally, the PakWheels suspect listings count is relatively high compared to the other data points.",0.7,ok,,2026-12-11 05:21:13
+allam,allam-2-7b,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"1. In Pakistan, there is a growing EV market: The number of PakWheels used EV listings (50) indicates an increasing interest in electric vehicles.
+2. Tesla is popular among EV buyers in Pakistan: Among the brands with listings, Tesla has the highest median price (150 lakh PKR) compared to other brands.
+3. BYD is not significantly present in Pakistan EV market: BYD has the highest percentage change in stock price (-31.8%) among EV companies, but there are no PakWheels listings for BYD EVs. ""not in data"" for BYD's impact on the Pakistani market.",0.4,ok,,2026-12-11 05:21:16
+cohere,command-a-03-2025,Q1_trends,"From this data, list the 4 most important EV market trends as bullet points. Include at least one number from the data in each bullet.","- **China dominates global EV sales**, accounting for **13,300,000** units in 2025, over 62% of the world’s total.  
 - **EV range and efficiency are improving**, with a median range of **420 km** and median efficiency of **182 Wh/km** in Europe’s EV database.  
-- **Charging infrastructure is expanding**, with **92,337** charging stations in the US, led by California with **22,317**.  
-- **EV stock prices are volatile**, with BYDDY, LCID, NIO, and RIVN dropping **31.9% to 38.5%** between September and December 2026.",3.6,ok,,2026-12-10 02:34:07
-cohere,command-a-03-2025,Q2_anomaly,"Which items in this data look suspicious or inconsistent (outliers, mismatches)? List only what is visible in the data.","1. **China's EV sales dominance**: China's 13,300,000 EV sales in 2025 is significantly higher than the combined sales of the next four countries (United States, Germany, United Kingdom, and France), which total 3,540,000.
-
-2. **US EV charging stations distribution**: California has 22,317 charging stations, which is more than the combined total of the next two states (New York and Massachusetts) with 11,205.
-
-3. **EV stock price changes**: The stock price changes for EV companies (BYDDY, LCID, NIO, RIVN, TSLA) show significant declines, with TSLA's -4.0% being much lower than the others, which range from -31.9% to -38.5%.
-
-4. **PakWheels used EV listings**: The median price of used EVs in Pakistan (PKR 89.9 lakh) seems high compared to some brands' median prices, such as Alektra (PKR 15 lakh) and Nissan (PKR 52 lakh).
-
-5. **EV Database (Europe) median efficiency**: The median efficiency of 182 Wh/km seems relatively high, considering some high-range models like the Mercedes-Benz EQS 450+ with 765 km range.",5.5,ok,,2026-12-10 02:34:13
-cohere,command-a-03-2025,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"1. **Median used EV price is PKR 89.9 lakh**: This reflects the central price point for used EVs listed on PakWheels.  
-2. **Luxury brands dominate higher prices**: Brands like BMW, Porsche, and Mercedes-Benz have median prices above PKR 185 lakh, indicating a premium segment presence.  
-3. **Limited market activity**: Only 75 used EV listings on PakWheels, with 5 flagged as suspect, suggests a small and potentially cautious market.  
-
-Other aspects like sales volume, consumer demand, or government policies are **not in data**.",3.1,ok,,2026-12-10 02:34:20
+- **Charging infrastructure is expanding**, with **92,361** charging stations in the US, led by California with **22,311**.  
+- **EV stock prices are volatile**, with BYD, NIO, and Rivian stocks dropping **31.8% to 32.8%** between September and December 2026.",2.5,ok,,2026-12-11 05:21:18
+cohere,command-a-03-2025,Q2_anomaly,"Which items in this data look suspicious or inconsistent (outliers, mismatches)? List only what is visible in the data.","1. **China's EV sales dominance**: China's 13,300,000 EV sales in 2025 is significantly higher than the combined sales of the next four countries (United States, Germany, United Kingdom, and France), which total 3,540,000.  
+2. **US EV charging stations in Massachusetts (MA)**: MA has 4,981 charging stations, which seems high compared to NY (6,199) given population and EV adoption differences.  
+3. **PakWheels used EV median price**: The median price of PKR 82.0 lakh seems inconsistent with brand-specific medians, especially since brands like Tesla (PKR 150 lakh) and Mercedes-Benz (PKR 220 lakh) are significantly higher.  
+4. **EV stock changes**: The sharp drops in BYDDY (-31.8%), LCID (-29.6%), NIO (-32.8%), and RIVN (-31.3%) contrast with TSLA's milder decline (-4.8%), which may be unusual given market trends.  
+5. **Wikipedia daily views**: The average of 351 views and maximum of 478 views for the 'Electric vehicle' page seem low for a globally significant topic.",4.3,ok,,2026-12-11 05:21:23
+cohere,command-a-03-2025,Q3_pakistan,What 3 short conclusions can be drawn about the Pakistan EV market from this data? Do not speculate beyond the data; write 'not in data' where the data is missing.,"1. **Median used EV price is PKR 82.0 lakh**: This is the central price point for used EVs listed on PakWheels.  
+2. **Tesla is the most expensive brand**: Median price for Tesla is PKR 150 lakh, the highest among listed brands.  
+3. **Market size and growth not in data**: No information is provided about Pakistan’s total EV sales, market share, or growth trends.",1.5,ok,,2026-12-11 05:21:29
