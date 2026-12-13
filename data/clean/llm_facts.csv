@@ -1,14 +1,14 @@
 fact_id,fact,fetched_at
-owid_latest_year,Latest year in global EV sales data: 2025,2026-12-12 05:05:47
-world_total,"World EV sales in 2025: 21,200,000",2026-12-12 05:05:47
-owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-12 05:05:47
-china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-12 05:05:47
-us_stations,"US EV charging stations total: 92,308. Top states: CA 22,305, NY 6,192, MA 4,982",2026-12-12 05:05:47
-evdb_summary,"EV Database (Europe), 1131 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-12 05:05:47
-evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-12 05:05:47
-pk_listings,"PakWheels used EV listings: 75 total, 69 with clean price. Median price PKR 82.0 lakh",2026-12-12 05:05:47
-pk_brand_price,"Median PKR lakh by brand: Honri 35, Smart 44, JMEV 50, MG 52, Dongfeng 56, Chery 60, Hyundai 61, Nissan 68, BYD 85, Forthing 86, Deepal 122, Audi 144, Tesla 150, BMW 256, Mercedes-Benz 256, Porsche 285",2026-12-12 05:05:47
-pk_suspect,PakWheels listings flagged suspect (missing/odd price): 6,2026-12-12 05:05:47
-stock_change,"EV stock change over data window (2026-09-14 to 2026-12-11): BYDDY -30.0%, LCID -28.4%, NIO -28.3%, RIVN -24.5%, TSLA -2.7%",2026-12-12 05:05:47
-wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 354, max 482",2026-12-12 05:05:47
-news,"Recent headlines: Tesla caught running janky Cybercab test with dolls on milk crates | BMW now offers some of the longest-range EVs, several with 400 miles or more | Hyundai wants its next EVs to be tougher, faster, and more capable | Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more | Fully electric cars just outsold ICE cars in China over 12 months | Toyota’s bigger electric SUV gets up to $6,500 off in some places",2026-12-12 05:05:47
+owid_latest_year,Latest year in global EV sales data: 2025,2026-12-13 03:56:32
+world_total,"World EV sales in 2025: 21,200,000",2026-12-13 03:56:32
+owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-13 03:56:32
+china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-13 03:56:32
+us_stations,"US EV charging stations total: 92,327. Top states: CA 22,303, NY 6,194, MA 4,984",2026-12-13 03:56:32
+evdb_summary,"EV Database (Europe), 1131 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-13 03:56:32
+evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-13 03:56:32
+pk_listings,"PakWheels used EV listings: 75 total, 70 with clean price. Median price PKR 84.0 lakh",2026-12-13 03:56:32
+pk_brand_price,"Median PKR lakh by brand: Honri 35, JMEV 50, Chery 60, Hyundai 62, MG 62, Nissan 63, BYD 86, Forthing 89, Toyota 129, Audi 142, Mercedes-Benz 209, BMW 232, Porsche 285",2026-12-13 03:56:32
+pk_suspect,PakWheels listings flagged suspect (missing/odd price): 5,2026-12-13 03:56:32
+stock_change,"EV stock change over data window (2026-09-14 to 2026-12-11): BYDDY -30.0%, LCID -28.4%, NIO -28.3%, RIVN -24.5%, TSLA -2.7%",2026-12-13 03:56:32
+wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 355, max 482",2026-12-13 03:56:32
+news,"Recent headlines: Tesla caught running janky Cybercab test with dolls on milk crates | BMW now offers some of the longest-range EVs, several with 400 miles or more | Hyundai wants its next EVs to be tougher, faster, and more capable | Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more | Ferquiastur goes green with 30 new 1,142 hp IVECO electric semi trucks | Zeekr celebrates 1 MILLION deliveries as it plans South American expansion",2026-12-13 03:56:32
