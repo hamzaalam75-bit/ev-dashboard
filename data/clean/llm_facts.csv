@@ -1,14 +1,14 @@
 fact_id,fact,fetched_at
-owid_latest_year,Latest year in global EV sales data: 2025,2026-12-20 16:49:36
-world_total,"World EV sales in 2025: 21,200,000",2026-12-20 16:49:36
-owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-20 16:49:36
-china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-20 16:49:36
-us_stations,"US EV charging stations total: 92,416. Top states: CA 22,354, NY 6,194, MA 4,995",2026-12-20 16:49:36
-evdb_summary,"EV Database (Europe), 1136 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-20 16:49:36
-evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-20 16:49:36
-pk_listings,"PakWheels used EV listings: 75 total, 69 with clean price. Median price PKR 91.5 lakh",2026-12-20 16:49:36
-pk_brand_price,"Median PKR lakh by brand: GUGO 29, Honri 39, Smart 40, Nissan 47, Hyundai 54, Seres 55, Dongfeng 56, Chery 60, MG 62, Forthing 83, BYD 86, Jaecoo 100, Deepal 130, Tesla 140, Audi 140, Mercedes-Benz 205, BMW 224, Porsche 318",2026-12-20 16:49:36
-pk_suspect,PakWheels listings flagged suspect (missing/odd price): 6,2026-12-20 16:49:36
-stock_change,"EV stock change over data window (2026-09-21 to 2026-12-18): BYDDY -32.4%, LCID -27.4%, NIO -27.2%, RIVN -18.2%, TSLA +4.8%",2026-12-20 16:49:36
-wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 362, max 493",2026-12-20 16:49:36
-news,"Recent headlines: Rivian says R2 is coming to Canada in mid-2027, still without a price | Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit ne | Subaru’s next electric SUV looks ready to get dirty | Hyundai’s new Santa Fe Hybrid paves the way for something even more electric | Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality | Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",2026-12-20 16:49:36
+owid_latest_year,Latest year in global EV sales data: 2025,2026-12-21 03:56:04
+world_total,"World EV sales in 2025: 21,200,000",2026-12-21 03:56:04
+owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-21 03:56:04
+china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-21 03:56:04
+us_stations,"US EV charging stations total: 92,427. Top states: CA 22,353, NY 6,191, MA 4,995",2026-12-21 03:56:04
+evdb_summary,"EV Database (Europe), 1136 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-21 03:56:04
+evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-21 03:56:04
+pk_listings,"PakWheels used EV listings: 75 total, 68 with clean price. Median price PKR 88.8 lakh",2026-12-21 03:56:04
+pk_brand_price,"Median PKR lakh by brand: GUGO 29, Honri 38, Smart 40, Nissan 47, Hyundai 54, Seres 55, Dongfeng 56, MG 56, Chery 60, Forthing 83, BYD 86, Jaecoo 100, Deepal 131, Tesla 140, Audi 141, Mercedes-Benz 205, BMW 222, Porsche 318",2026-12-21 03:56:04
+pk_suspect,PakWheels listings flagged suspect (missing/odd price): 7,2026-12-21 03:56:04
+stock_change,"EV stock change over data window (2026-09-21 to 2026-12-18): BYDDY -32.4%, LCID -27.4%, NIO -27.2%, RIVN -18.2%, TSLA +4.8%",2026-12-21 03:56:04
+wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 362, max 493",2026-12-21 03:56:04
+news,"Recent headlines: Rivian says R2 is coming to Canada in mid-2027, still without a price | Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit ne | Subaru’s next electric SUV looks ready to get dirty | Hyundai’s new Santa Fe Hybrid paves the way for something even more electric | EV sales are SURGING in Canada, up nearly 50% through Q3 | Survey Sunday: what are YOU hoping to unwrap this holiday season?",2026-12-21 03:56:04
