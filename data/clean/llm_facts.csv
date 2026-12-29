@@ -1,14 +1,14 @@
 fact_id,fact,fetched_at
-owid_latest_year,Latest year in global EV sales data: 2025,2026-12-28 21:58:43
-world_total,"World EV sales in 2025: 21,200,000",2026-12-28 21:58:43
-owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-28 21:58:43
-china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-28 21:58:43
-us_stations,"US EV charging stations total: 92,384. Top states: CA 22,320, NY 6,203, MA 5,005",2026-12-28 21:58:43
-evdb_summary,"EV Database (Europe), 1136 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-28 21:58:43
-evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-28 21:58:43
-pk_listings,"PakWheels used EV listings: 75 total, 73 with clean price. Median price PKR 82.0 lakh",2026-12-28 21:58:43
-pk_brand_price,"Median PKR lakh by brand: Honri 29, GUGO 30, Chery 60, Nissan 64, MG 66, BYD 86, Forthing 86, Deepal 130, Tesla 130, Audi 145, Mercedes-Benz 196, BMW 208, Porsche 480",2026-12-28 21:58:43
-pk_suspect,PakWheels listings flagged suspect (missing/odd price): 2,2026-12-28 21:58:43
-stock_change,"EV stock change over data window (2026-09-29 to 2026-12-28): BYDDY -26.5%, LCID -29.7%, NIO -25.3%, RIVN -15.1%, TSLA +9.3%",2026-12-28 21:58:43
-wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 352, max 493",2026-12-28 21:58:43
-news,Recent headlines: Tesla still doesn’t know how much compute self-driving needs | Toyota reveals a closer look at the next Corolla [Video] | New electric BMW M3 proves to be quicker than BMW M4 GT4 [video] | Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true | Chevy’s bigger electric SUV could be running out of time | Ireland just broke its wind power record – but there’s a catch,2026-12-28 21:58:43
+owid_latest_year,Latest year in global EV sales data: 2025,2026-12-29 05:54:28
+world_total,"World EV sales in 2025: 21,200,000",2026-12-29 05:54:28
+owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2026-12-29 05:54:28
+china_growth,China EV sales growth 2024->2025: 17.7%,2026-12-29 05:54:28
+us_stations,"US EV charging stations total: 92,400. Top states: CA 22,322, NY 6,206, MA 5,006",2026-12-29 05:54:28
+evdb_summary,"EV Database (Europe), 1136 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2026-12-29 05:54:28
+evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2026-12-29 05:54:28
+pk_listings,"PakWheels used EV listings: 75 total, 73 with clean price. Median price PKR 77.0 lakh",2026-12-29 05:54:28
+pk_brand_price,"Median PKR lakh by brand: Honri 29, GUGO 30, Chery 60, Nissan 64, MG 66, BYD 86, Forthing 89, Deepal 130, Tesla 130, Audi 170, Mercedes-Benz 196, BMW 208, Porsche 480",2026-12-29 05:54:28
+pk_suspect,PakWheels listings flagged suspect (missing/odd price): 2,2026-12-29 05:54:28
+stock_change,"EV stock change over data window (2026-09-29 to 2026-12-28): BYDDY -26.4%, LCID -29.7%, NIO -25.3%, RIVN -15.1%, TSLA +9.3%",2026-12-29 05:54:28
+wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 351, max 493",2026-12-29 05:54:28
+news,"Recent headlines: Tesla still doesn’t know how much compute self-driving needs | Toyota reveals a closer look at the next Corolla [Video] | New electric BMW M3 proves to be quicker than BMW M4 GT4 [video] | Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true | Patent drawings may show the next Ferrari EV – and it is NOTHING like the Luce | The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?",2026-12-29 05:54:28
