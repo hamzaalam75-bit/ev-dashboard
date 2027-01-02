@@ -1,14 +1,14 @@
 fact_id,fact,fetched_at
-owid_latest_year,Latest year in global EV sales data: 2025,2027-01-02 04:50:51
-world_total,"World EV sales in 2025: 21,200,000",2027-01-02 04:50:51
-owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2027-01-02 04:50:51
-china_growth,China EV sales growth 2024->2025: 17.7%,2027-01-02 04:50:51
-us_stations,"US EV charging stations total: 92,858. Top states: CA 22,491, NY 6,227, MA 5,021",2027-01-02 04:50:51
-evdb_summary,"EV Database (Europe), 1136 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2027-01-02 04:50:51
-evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2027-01-02 04:50:51
-pk_listings,"PakWheels used EV listings: 75 total, 71 with clean price. Median price PKR 77.0 lakh",2027-01-02 04:50:51
-pk_brand_price,"Median PKR lakh by brand: GUGO 28, Inverex 38, Smart 40, Nissan 50, Chery 60, MG 64, BYD 77, Forthing 89, Toyota 139, Audi 148, Tesla 150, Porsche 312, Jaguar 350, Mercedes-Benz 350",2027-01-02 04:50:51
-pk_suspect,PakWheels listings flagged suspect (missing/odd price): 4,2027-01-02 04:50:51
-stock_change,"EV stock change over data window (2026-10-01 to 2026-12-31): BYDDY -22.6%, LCID -32.7%, NIO -25.6%, RIVN -13.9%, TSLA +10.1%",2027-01-02 04:50:51
-wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 351, max 493",2027-01-02 04:50:51
-news,"Recent headlines: EV predictions for 2027: China nears 90%, US bets on Ford and Rivian | Toyota’s next Yaris could become an affordable EV | EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Wor | Ford’s Fiesta ST could make a comeback as an electric hot hatch | 6 ways to get the best range from your EV in winter | 2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",2027-01-02 04:50:51
+owid_latest_year,Latest year in global EV sales data: 2025,2027-01-02 17:54:11
+world_total,"World EV sales in 2025: 21,200,000",2027-01-02 17:54:11
+owid_top5,"Top 5 countries by EV sales in 2025: China 13,300,000, United States 1,530,000, Germany 860,000, United Kingdom 700,000, France 450,000",2027-01-02 17:54:11
+china_growth,China EV sales growth 2024->2025: 17.7%,2027-01-02 17:54:11
+us_stations,"US EV charging stations total: 92,860. Top states: CA 22,493, NY 6,227, MA 5,021",2027-01-02 17:54:11
+evdb_summary,"EV Database (Europe), 1136 models with specs: median range 420 km, median battery 77.0 kWh, median efficiency 182 Wh/km",2027-01-02 17:54:11
+evdb_best_range,Longest range model: Mercedes-Benz EQS 450+ (MY26) 765 km,2027-01-02 17:54:11
+pk_listings,"PakWheels used EV listings: 75 total, 71 with clean price. Median price PKR 77.0 lakh",2027-01-02 17:54:11
+pk_brand_price,"Median PKR lakh by brand: Inverex 36, Nissan 50, JMEV 52, Chery 59, MG 66, BYD 81, Jaecoo 85, Forthing 89, Tesla 131, Toyota 139, Mercedes-Benz 145, Audi 155, BMW 250, Porsche 288",2027-01-02 17:54:11
+pk_suspect,PakWheels listings flagged suspect (missing/odd price): 4,2027-01-02 17:54:11
+stock_change,"EV stock change over data window (2026-10-01 to 2026-12-31): BYDDY -22.6%, LCID -32.7%, NIO -25.6%, RIVN -13.9%, TSLA +10.1%",2027-01-02 17:54:11
+wiki_views,"Wikipedia 'Electric vehicle' daily views: avg 351, max 493",2027-01-02 17:54:11
+news,"Recent headlines: EV predictions for 2027: China nears 90%, US bets on Ford and Rivian | Toyota’s next Yaris could become an affordable EV | EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Wor | Ford’s Fiesta ST could make a comeback as an electric hot hatch | Tesla (TSLA) Q4 2026 deliveries hit record 511,037, beating estimates | 6 ways to get the best range from your EV in winter",2027-01-02 17:54:11
